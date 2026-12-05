@@ -6,6 +6,7 @@ const all = `<div class="sb-row">
   <button class="ui-button ui-button--primary" type="button">Save</button>
   <button class="ui-button ui-button--secondary" type="button">Cancel</button>
   <button class="ui-button ui-button--danger" type="button">Delete</button>
+  <button class="ui-button ui-button--danger-outline" type="button">Delete…</button>
   <button class="ui-button ui-button--ghost" type="button">Edit</button>
   <button class="ui-button ui-button--primary" type="button" disabled>Disabled</button>
 </div>
@@ -16,6 +17,7 @@ const all = `<div class="sb-row">
 export const Primary = story(`<button class="ui-button ui-button--primary" type="button">Save</button>`);
 export const Secondary = story(`<button class="ui-button ui-button--secondary" type="button">Cancel</button>`);
 export const Danger = story(`<button class="ui-button ui-button--danger" type="button">Delete</button>`);
+export const DangerOutline = story(`<button class="ui-button ui-button--danger-outline" type="button">Delete…</button>`, { name: "Danger outline" });
 export const Ghost = story(`<button class="ui-button ui-button--ghost" type="button">Edit</button>`);
 export const Disabled = story(`<button class="ui-button ui-button--primary" type="button" disabled>Save</button>`);
 export const LargeBlock = story(

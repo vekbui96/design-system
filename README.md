@@ -79,7 +79,7 @@ Components and sites use only these (never a theme's primitives such as `--paper
 
 | Component | Classes |
 | --- | --- |
-| Button | `ui-button` + `--primary` / `--secondary` / `--danger` / `--ghost`, `--lg`, `--block` |
+| Button | `ui-button` + `--primary` / `--secondary` / `--danger` / `--danger-outline` / `--ghost`, `--lg`, `--block` |
 | Input, select, textarea | `ui-input` (+ `.num`, `--area`), `ui-select` > `ui-select__control` |
 | Field | `ui-field`, `__label`, `__hint`, `__error` |
 | Card | `ui-card` |

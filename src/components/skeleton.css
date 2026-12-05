@@ -7,7 +7,6 @@
 
 .ui-skeleton {
   display: block;
-  min-height: var(--space-4);
   border-radius: var(--radius-sm);
   background: var(--surface-2);
   animation: ui-pulse 1.4s var(--ease) infinite alternate;

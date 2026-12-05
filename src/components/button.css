@@ -1,6 +1,6 @@
 /*
  * Button: <button class="ui-button ui-button--primary">. From Commons src/ui/Button.
- * Variants: primary, secondary, danger, ghost. Sizes: default (44px), --lg (64px, the
+ * Variants: primary, secondary, danger, danger-outline (a quiet destructive action), ghost. Sizes: default (44px), --lg (64px, the
  * thumb-reach action). --block fills the row.
  */
 
@@ -41,6 +41,13 @@
   color: var(--on-danger);
 }
 
+/* A destructive action that is not the main one ("Delete…" among other actions). */
+.ui-button--danger-outline {
+  background: var(--surface);
+  color: var(--danger);
+  border-color: var(--line-strong);
+}
+
 /* Text-only: an inline action or a back link that is a button. */
 .ui-button--ghost {
   background: transparent;
@@ -73,6 +80,9 @@
   }
   .ui-button--danger:hover:not(:disabled) {
     background: var(--danger-hover);
+  }
+  .ui-button--danger-outline:hover:not(:disabled) {
+    border-color: var(--danger);
   }
   .ui-button--ghost:hover:not(:disabled) {
     color: var(--accent-hover);

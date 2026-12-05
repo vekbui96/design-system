@@ -28,9 +28,13 @@
   column-gap: var(--space-3);
 }
 
+.ui-notice:has(> .ui-notice__icon) > :not(.ui-notice__icon) {
+  grid-column: 2;
+}
+
 .ui-notice__icon {
-  grid-row: span 2;
-  flex: none;
+  grid-row: 1;
+  align-self: start;
 }
 
 .ui-notice--ok {
