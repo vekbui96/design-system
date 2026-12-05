@@ -1,0 +1,30 @@
+/*
+ * Field: a label, the control, then a hint or an error. From Commons src/ui/Field.
+ *   <div class="ui-field"><label class="ui-field__label">..</label><input class="ui-input">
+ *   <p class="ui-field__hint">..</p></div>
+ */
+
+.ui-field {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.ui-field__label {
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-base);
+}
+
+.ui-field__hint,
+.ui-field__error {
+  margin: 0;
+  font-size: var(--text-sm);
+}
+
+.ui-field__hint {
+  color: var(--text-muted);
+}
+
+.ui-field__error {
+  color: var(--danger);
+}

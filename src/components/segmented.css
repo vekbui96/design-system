@@ -1,0 +1,60 @@
+/*
+ * Segmented control: two to four options, one pressed (the theme toggle).
+ * From Commons src/ui/ThemeToggle.
+ *   <div class="ui-segmented" role="group" aria-label="Theme">
+ *     <button class="ui-segmented__option" aria-pressed="true">Light</button> ...
+ */
+
+.ui-segmented {
+  display: inline-flex;
+  padding: 0.1875rem;
+  gap: 0.1875rem;
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.ui-segmented__option {
+  min-height: calc(var(--tap) - 0.5rem);
+  min-width: var(--tap);
+  padding: 0 var(--space-3);
+  border: var(--hairline) solid transparent;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+}
+
+.ui-segmented__option[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* Keep the full 44px hit area on touch screens. */
+@media (pointer: coarse) {
+  .ui-segmented__option {
+    min-height: var(--tap);
+  }
+}
+
+@media (hover: hover) {
+  .ui-segmented__option:hover:not([aria-pressed="true"]) {
+    color: var(--text);
+    background: var(--surface-2);
+  }
+}
+
+@media (forced-colors: active) {
+  .ui-segmented__option {
+    border: 1px solid ButtonText;
+  }
+  .ui-segmented__option[aria-pressed="true"] {
+    forced-color-adjust: none;
+    background: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+  }
+}

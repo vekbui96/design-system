@@ -1,0 +1,70 @@
+/* Storybook chrome only (never shipped). Roles and scale tokens like everything else. */
+
+body {
+  background: var(--bg);
+}
+
+/* The "All themes" matrix: every theme x mode side by side, each panel scoped. */
+.sb-matrix {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: var(--space-4);
+}
+
+.sb-panel {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+}
+
+.sb-panel__label {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+}
+
+.sb-stack {
+  display: grid;
+  gap: var(--space-4);
+  max-width: var(--column);
+}
+
+.sb-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* Fixed-position components drawn in place inside a story. */
+.sb-inplace .ui-toast-region {
+  position: static;
+}
+
+.sb-inplace .ui-dialog {
+  position: static;
+  margin: 0;
+}
+
+.sb-swatch {
+  display: grid;
+  grid-template-columns: var(--tap) 1fr;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.sb-swatch__chip {
+  height: var(--tap);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius);
+}

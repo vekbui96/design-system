@@ -1,0 +1,49 @@
+/*
+ * Badge: the round header badge ("Private" on the private Commons). From Commons src/ui.
+ * For a small count on a chip or tab, use .ui-count (chip.css).
+ */
+
+.ui-badge {
+  flex-shrink: 0;
+  display: inline-grid;
+  place-items: center;
+  min-width: var(--tap);
+  height: var(--tap);
+  padding-inline: var(--space-3);
+  border: var(--hairline) solid transparent;
+  border-radius: var(--radius-full);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* Status variants (a quiet label, always with a word, never colour alone). */
+.ui-badge--ok {
+  background: var(--ok-bg);
+  color: var(--ok);
+}
+.ui-badge--warn {
+  background: var(--warn-bg);
+  color: var(--warn);
+}
+.ui-badge--danger {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+/* Inline size: sits in a line of text or a list row. */
+.ui-badge--sm {
+  min-width: 0;
+  height: auto;
+  padding: var(--space-1) var(--space-2);
+}
+
+@media (forced-colors: active) {
+  .ui-badge {
+    border-color: CanvasText;
+  }
+}

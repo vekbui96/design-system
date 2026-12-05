@@ -1,0 +1,494 @@
+{
+  "$description": "Commons theme (also Ops and NFC controls). Ported from commons src/styles/tokens.css.",
+  "_palette": {
+    "paper": {
+      "0": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "50": {
+        "$type": "color",
+        "$value": "#fbfaf7"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#f4f2ec"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#ece9e1"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#d9d6cc"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#7d7a71"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#5f625f"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#1b1d21"
+      }
+    },
+    "night": {
+      "100": {
+        "$type": "color",
+        "$value": "#e9e7e1"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#a3a6a8"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#767b84"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#30343a"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#252930"
+      },
+      "850": {
+        "$type": "color",
+        "$value": "#1c1f24"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#14161a"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#0f1420"
+      }
+    },
+    "cobalt": {
+      "100": {
+        "$type": "color",
+        "$value": "#e3e9f7"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#a3bdff"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#7ea3ff"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#1f4fbf"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#173e98"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#1f2a44"
+      }
+    },
+    "green": {
+      "100": {
+        "$type": "color",
+        "$value": "#e3eee5"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#6cc28a"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#2a6f42"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#1b2b21"
+      }
+    },
+    "amber": {
+      "100": {
+        "$type": "color",
+        "$value": "#f5ebd7"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#e0a84a"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#8a5800"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#2e2616"
+      }
+    },
+    "red": {
+      "100": {
+        "$type": "color",
+        "$value": "#f8e4e1"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#ffb0a8"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#ff8a80"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#b3261e"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#8f1e18"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#35201f"
+      }
+    },
+    "indigo": {
+      "100": {
+        "$type": "color",
+        "$value": "#e6e6f5"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#aeb2ff"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#3f45a8"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#262848"
+      }
+    },
+    "steel": {
+      "100": {
+        "$type": "color",
+        "$value": "#e1e8ee"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#9cc0d8"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#2f5672"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#1e2b34"
+      }
+    },
+    "slate": {
+      "100": {
+        "$type": "color",
+        "$value": "#e6e7ea"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#c4c8cf"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#3d434c"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#272a30"
+      }
+    },
+    "stone": {
+      "100": {
+        "$type": "color",
+        "$value": "#ebe8e0"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#cfc9bc"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#5a5549"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#2a2824"
+      }
+    }
+  },
+  "font": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": [
+        "Source Sans 3",
+        "Source Sans 3 Fallback Win",
+        "Source Sans 3 Fallback Apple",
+        "Segoe UI",
+        "-apple-system",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "display": {
+      "$type": "fontFamily",
+      "$value": [
+        "Newsreader",
+        "Newsreader Fallback Win",
+        "Newsreader Fallback Apple",
+        "Georgia",
+        "Times New Roman",
+        "serif"
+      ]
+    },
+    "mono": {
+      "$type": "fontFamily",
+      "$value": [
+        "JetBrains Mono",
+        "JetBrains Mono Fallback Win",
+        "JetBrains Mono Fallback Apple",
+        "ui-monospace",
+        "Cascadia Mono",
+        "Consolas",
+        "monospace"
+      ]
+    }
+  },
+  "shadow": {
+    "paper": {
+      "$type": "shadow",
+      "$value": "0 1px 2px rgb(27 29 33 / 0.06), 0 8px 24px rgb(27 29 33 / 0.1)"
+    },
+    "night": {
+      "$type": "shadow",
+      "$value": "0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.45)"
+    }
+  },
+  "scrim": {
+    "paper": {
+      "$type": "color",
+      "$value": "rgb(27 29 33 / 0.4)"
+    },
+    "night": {
+      "$type": "color",
+      "$value": "rgb(0 0 0 / 0.6)"
+    }
+  },
+  "modes": {
+    "light": {
+      "bg": {
+        "$value": "{_palette.paper.100}"
+      },
+      "surface": {
+        "$value": "{_palette.paper.50}"
+      },
+      "surface-2": {
+        "$value": "{_palette.paper.200}"
+      },
+      "text": {
+        "$value": "{_palette.paper.900}"
+      },
+      "text-muted": {
+        "$value": "{_palette.paper.700}"
+      },
+      "line": {
+        "$value": "{_palette.paper.300}"
+      },
+      "line-strong": {
+        "$value": "{_palette.paper.500}"
+      },
+      "accent": {
+        "$value": "{_palette.cobalt.700}"
+      },
+      "accent-hover": {
+        "$value": "{_palette.cobalt.900}"
+      },
+      "accent-soft": {
+        "$value": "{_palette.cobalt.100}"
+      },
+      "on-accent": {
+        "$value": "{_palette.paper.0}"
+      },
+      "focus": {
+        "$value": "{_palette.cobalt.700}"
+      },
+      "ok": {
+        "$value": "{_palette.green.700}"
+      },
+      "ok-bg": {
+        "$value": "{_palette.green.100}"
+      },
+      "warn": {
+        "$value": "{_palette.amber.700}"
+      },
+      "warn-bg": {
+        "$value": "{_palette.amber.100}"
+      },
+      "danger": {
+        "$value": "{_palette.red.700}"
+      },
+      "danger-hover": {
+        "$value": "{_palette.red.900}"
+      },
+      "danger-bg": {
+        "$value": "{_palette.red.100}"
+      },
+      "on-danger": {
+        "$value": "{_palette.paper.0}"
+      },
+      "scrollbar-thumb": {
+        "$value": "{_palette.paper.500}"
+      },
+      "shadow-raised": {
+        "$value": "{shadow.paper}"
+      },
+      "scrim": {
+        "$value": "{scrim.paper}"
+      },
+      "tint-cobalt-bg": {
+        "$value": "{_palette.cobalt.100}"
+      },
+      "tint-cobalt-fg": {
+        "$value": "{_palette.cobalt.700}"
+      },
+      "tint-indigo-bg": {
+        "$value": "{_palette.indigo.100}"
+      },
+      "tint-indigo-fg": {
+        "$value": "{_palette.indigo.700}"
+      },
+      "tint-steel-bg": {
+        "$value": "{_palette.steel.100}"
+      },
+      "tint-steel-fg": {
+        "$value": "{_palette.steel.700}"
+      },
+      "tint-slate-bg": {
+        "$value": "{_palette.slate.100}"
+      },
+      "tint-slate-fg": {
+        "$value": "{_palette.slate.700}"
+      },
+      "tint-stone-bg": {
+        "$value": "{_palette.stone.100}"
+      },
+      "tint-stone-fg": {
+        "$value": "{_palette.stone.700}"
+      }
+    },
+    "dark": {
+      "bg": {
+        "$value": "{_palette.night.900}"
+      },
+      "surface": {
+        "$value": "{_palette.night.850}"
+      },
+      "surface-2": {
+        "$value": "{_palette.night.800}"
+      },
+      "text": {
+        "$value": "{_palette.night.100}"
+      },
+      "text-muted": {
+        "$value": "{_palette.night.300}"
+      },
+      "line": {
+        "$value": "{_palette.night.700}"
+      },
+      "line-strong": {
+        "$value": "{_palette.night.500}"
+      },
+      "accent": {
+        "$value": "{_palette.cobalt.300}"
+      },
+      "accent-hover": {
+        "$value": "{_palette.cobalt.200}"
+      },
+      "accent-soft": {
+        "$value": "{_palette.cobalt.dim}"
+      },
+      "on-accent": {
+        "$value": "{_palette.night.950}"
+      },
+      "focus": {
+        "$value": "{_palette.cobalt.300}"
+      },
+      "ok": {
+        "$value": "{_palette.green.300}"
+      },
+      "ok-bg": {
+        "$value": "{_palette.green.dim}"
+      },
+      "warn": {
+        "$value": "{_palette.amber.300}"
+      },
+      "warn-bg": {
+        "$value": "{_palette.amber.dim}"
+      },
+      "danger": {
+        "$value": "{_palette.red.300}"
+      },
+      "danger-hover": {
+        "$value": "{_palette.red.200}"
+      },
+      "danger-bg": {
+        "$value": "{_palette.red.dim}"
+      },
+      "on-danger": {
+        "$value": "{_palette.night.950}"
+      },
+      "scrollbar-thumb": {
+        "$value": "{_palette.night.500}"
+      },
+      "shadow-raised": {
+        "$value": "{shadow.night}"
+      },
+      "scrim": {
+        "$value": "{scrim.night}"
+      },
+      "tint-cobalt-bg": {
+        "$value": "{_palette.cobalt.dim}"
+      },
+      "tint-cobalt-fg": {
+        "$value": "{_palette.cobalt.200}"
+      },
+      "tint-indigo-bg": {
+        "$value": "{_palette.indigo.dim}"
+      },
+      "tint-indigo-fg": {
+        "$value": "{_palette.indigo.300}"
+      },
+      "tint-steel-bg": {
+        "$value": "{_palette.steel.dim}"
+      },
+      "tint-steel-fg": {
+        "$value": "{_palette.steel.300}"
+      },
+      "tint-slate-bg": {
+        "$value": "{_palette.slate.dim}"
+      },
+      "tint-slate-fg": {
+        "$value": "{_palette.slate.300}"
+      },
+      "tint-stone-bg": {
+        "$value": "{_palette.stone.dim}"
+      },
+      "tint-stone-fg": {
+        "$value": "{_palette.stone.300}"
+      }
+    }
+  }
+}

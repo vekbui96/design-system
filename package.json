@@ -1,0 +1,51 @@
+{
+  "name": "@vekbui96/design-system",
+  "version": "1.0.0",
+  "description": "Ve's shared design system: DTCG tokens, per-site themes (commons, portfolio, cardlens) and framework-neutral component CSS",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vekbui96/design-system.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "files": [
+    "dist",
+    "tokens",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/tokens.d.ts",
+      "default": "./dist/tokens.js"
+    },
+    "./tokens.json": "./dist/tokens.json",
+    "./tokens.css": "./dist/tokens.css",
+    "./base.css": "./dist/base.css",
+    "./components.css": "./dist/components.css",
+    "./components/*": "./dist/components/*",
+    "./themes/*": "./dist/themes/*",
+    "./fonts/*": "./dist/fonts/*",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check:build": "node scripts/build.mjs --check",
+    "test": "node --test \"test/*.test.mjs\"",
+    "verify": "npm run check:build && npm run test",
+    "storybook": "storybook dev -p 6008 --no-open",
+    "build-storybook": "node scripts/build.mjs && storybook build -o storybook-static --disable-telemetry"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "10.6.10",
+    "@storybook/html-vite": "10.6.10",
+    "storybook": "10.6.10",
+    "vite": "6.4.6"
+  }
+}

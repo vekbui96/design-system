@@ -1,0 +1,95 @@
+/*
+ * Switch (toggle): an on/off setting that applies at once. A real checkbox, so it
+ * works with forms, labels and the keyboard.
+ *   <label class="ui-switch">
+ *     <input type="checkbox" role="switch" class="ui-switch__input" checked>
+ *     <span class="ui-switch__label">Enabled</span>
+ *   </label>
+ */
+
+.ui-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--tap);
+  cursor: pointer;
+}
+
+.ui-switch__input {
+  appearance: none;
+  flex: none;
+  position: relative;
+  width: 2.75rem;
+  height: 1.5rem;
+  margin: 0;
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-full);
+  background: var(--surface-2);
+  cursor: pointer;
+  transition:
+    background-color var(--duration) var(--ease),
+    border-color var(--duration) var(--ease);
+}
+
+/* The knob. */
+.ui-switch__input::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  inset-inline-start: 0.1875rem;
+  width: 1.0625rem;
+  height: 1.0625rem;
+  border-radius: var(--radius-full);
+  background: var(--text-muted);
+  transform: translateY(-50%);
+  transition:
+    transform var(--duration) var(--ease),
+    background-color var(--duration) var(--ease);
+}
+
+.ui-switch__input:checked {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.ui-switch__input:checked::before {
+  background: var(--on-accent);
+  transform: translate(1.25rem, -50%);
+}
+
+.ui-switch__input:checked:dir(rtl)::before {
+  transform: translate(-1.25rem, -50%);
+}
+
+.ui-switch__input:disabled,
+.ui-switch__input:disabled + .ui-switch__label {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.ui-switch__label {
+  font-weight: var(--weight-semibold);
+}
+
+@media (hover: hover) {
+  .ui-switch:hover .ui-switch__input:not(:checked, :disabled) {
+    border-color: var(--text-muted);
+  }
+}
+
+@media (forced-colors: active) {
+  .ui-switch__input {
+    border-color: ButtonText;
+  }
+  .ui-switch__input::before {
+    background: ButtonText;
+  }
+  .ui-switch__input:checked {
+    forced-color-adjust: none;
+    background: Highlight;
+    border-color: Highlight;
+  }
+  .ui-switch__input:checked::before {
+    background: HighlightText;
+  }
+}

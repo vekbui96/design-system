@@ -1,0 +1,481 @@
+{
+  "$description": "Portfolio (solid-website). From src/ui/theme/_tokens.scss: white / near-black, cyan brand, Space Grotesk + Space Mono.",
+  "_palette": {
+    "ink": {
+      "0": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "50": {
+        "$type": "color",
+        "$value": "#f8fafc"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#eef1f5"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#e5e8ee"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#717b8d"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#5b6577"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#0b1220"
+      }
+    },
+    "deep": {
+      "100": {
+        "$type": "color",
+        "$value": "#e6eaf2"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#8b95a7"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#6b7587"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#222a38"
+      },
+      "850": {
+        "$type": "color",
+        "$value": "#1a2130"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#121723"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#0b0e14"
+      }
+    },
+    "cyan": {
+      "100": {
+        "$type": "color",
+        "$value": "#e4f9fc"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#67e8f9"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#22d3ee",
+        "$description": "The brand cyan: fills, rules, large headings, and the dark-mode accent. Fails AA as text on white."
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#0e7490",
+        "$description": "accent-ink on the site: cyan that holds AA for small text on white"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#155e75"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#0e2a33"
+      }
+    },
+    "sky": {
+      "100": {
+        "$type": "color",
+        "$value": "#e0f2fe"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#7dd3fc"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#0369a1"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#0c2536"
+      }
+    },
+    "teal": {
+      "100": {
+        "$type": "color",
+        "$value": "#e3f5f2"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#5eead4"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#0f766e"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#0d2724"
+      }
+    },
+    "green": {
+      "100": {
+        "$type": "color",
+        "$value": "#e3f5ec"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#34d399"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#047857"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#0f2a20"
+      }
+    },
+    "amber": {
+      "100": {
+        "$type": "color",
+        "$value": "#fdf1de"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#fbbf24"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#92400e"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#2d2310"
+      }
+    },
+    "red": {
+      "100": {
+        "$type": "color",
+        "$value": "#fdeaea"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#fca5a5"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#f87171"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#b91c1c"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#991b1b"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#2f1719"
+      }
+    },
+    "slate": {
+      "100": {
+        "$type": "color",
+        "$value": "#eceff3"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#cbd5e1"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#334155"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#1e2533"
+      }
+    },
+    "stone": {
+      "100": {
+        "$type": "color",
+        "$value": "#f2f0ed"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#d6d3d1"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#57534e"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#262321"
+      }
+    }
+  },
+  "font": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": [
+        "Space Grotesk",
+        "Segoe UI",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "display": {
+      "$type": "fontFamily",
+      "$value": [
+        "Space Grotesk",
+        "Segoe UI",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "mono": {
+      "$type": "fontFamily",
+      "$value": [
+        "Space Mono",
+        "ui-monospace",
+        "Cascadia Mono",
+        "Consolas",
+        "monospace"
+      ]
+    }
+  },
+  "shadow": {
+    "light": {
+      "$type": "shadow",
+      "$value": "0 1px 2px rgb(11 18 32 / 0.06), 0 8px 24px rgb(11 18 32 / 0.1)"
+    },
+    "dark": {
+      "$type": "shadow",
+      "$value": "0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.45)"
+    }
+  },
+  "scrim": {
+    "light": {
+      "$type": "color",
+      "$value": "rgb(8 11 18 / 0.55)"
+    },
+    "dark": {
+      "$type": "color",
+      "$value": "rgb(0 0 0 / 0.6)"
+    }
+  },
+  "modes": {
+    "light": {
+      "bg": {
+        "$value": "{_palette.ink.0}"
+      },
+      "surface": {
+        "$value": "{_palette.ink.50}"
+      },
+      "surface-2": {
+        "$value": "{_palette.ink.100}"
+      },
+      "text": {
+        "$value": "{_palette.ink.900}"
+      },
+      "text-muted": {
+        "$value": "{_palette.ink.600}"
+      },
+      "line": {
+        "$value": "{_palette.ink.200}"
+      },
+      "line-strong": {
+        "$value": "{_palette.ink.500}"
+      },
+      "accent": {
+        "$value": "{_palette.cyan.700}"
+      },
+      "accent-hover": {
+        "$value": "{_palette.cyan.800}"
+      },
+      "accent-soft": {
+        "$value": "{_palette.cyan.100}"
+      },
+      "on-accent": {
+        "$value": "{_palette.ink.0}"
+      },
+      "focus": {
+        "$value": "{_palette.cyan.700}"
+      },
+      "ok": {
+        "$value": "{_palette.green.700}"
+      },
+      "ok-bg": {
+        "$value": "{_palette.green.100}"
+      },
+      "warn": {
+        "$value": "{_palette.amber.700}"
+      },
+      "warn-bg": {
+        "$value": "{_palette.amber.100}"
+      },
+      "danger": {
+        "$value": "{_palette.red.700}"
+      },
+      "danger-hover": {
+        "$value": "{_palette.red.800}"
+      },
+      "danger-bg": {
+        "$value": "{_palette.red.100}"
+      },
+      "on-danger": {
+        "$value": "{_palette.ink.0}"
+      },
+      "scrollbar-thumb": {
+        "$value": "{_palette.ink.500}"
+      },
+      "shadow-raised": {
+        "$value": "{shadow.light}"
+      },
+      "scrim": {
+        "$value": "{scrim.light}"
+      },
+      "tint-cobalt-bg": {
+        "$value": "{_palette.cyan.100}"
+      },
+      "tint-cobalt-fg": {
+        "$value": "{_palette.cyan.700}"
+      },
+      "tint-indigo-bg": {
+        "$value": "{_palette.sky.100}"
+      },
+      "tint-indigo-fg": {
+        "$value": "{_palette.sky.700}"
+      },
+      "tint-steel-bg": {
+        "$value": "{_palette.teal.100}"
+      },
+      "tint-steel-fg": {
+        "$value": "{_palette.teal.700}"
+      },
+      "tint-slate-bg": {
+        "$value": "{_palette.slate.100}"
+      },
+      "tint-slate-fg": {
+        "$value": "{_palette.slate.700}"
+      },
+      "tint-stone-bg": {
+        "$value": "{_palette.stone.100}"
+      },
+      "tint-stone-fg": {
+        "$value": "{_palette.stone.700}"
+      }
+    },
+    "dark": {
+      "bg": {
+        "$value": "{_palette.deep.950}"
+      },
+      "surface": {
+        "$value": "{_palette.deep.900}"
+      },
+      "surface-2": {
+        "$value": "{_palette.deep.850}"
+      },
+      "text": {
+        "$value": "{_palette.deep.100}"
+      },
+      "text-muted": {
+        "$value": "{_palette.deep.300}"
+      },
+      "line": {
+        "$value": "{_palette.deep.800}"
+      },
+      "line-strong": {
+        "$value": "{_palette.deep.500}"
+      },
+      "accent": {
+        "$value": "{_palette.cyan.400}"
+      },
+      "accent-hover": {
+        "$value": "{_palette.sky.300}"
+      },
+      "accent-soft": {
+        "$value": "{_palette.cyan.dim}"
+      },
+      "on-accent": {
+        "$value": "{_palette.deep.950}"
+      },
+      "focus": {
+        "$value": "{_palette.cyan.400}"
+      },
+      "ok": {
+        "$value": "{_palette.green.300}"
+      },
+      "ok-bg": {
+        "$value": "{_palette.green.dim}"
+      },
+      "warn": {
+        "$value": "{_palette.amber.300}"
+      },
+      "warn-bg": {
+        "$value": "{_palette.amber.dim}"
+      },
+      "danger": {
+        "$value": "{_palette.red.300}"
+      },
+      "danger-hover": {
+        "$value": "{_palette.red.200}"
+      },
+      "danger-bg": {
+        "$value": "{_palette.red.dim}"
+      },
+      "on-danger": {
+        "$value": "{_palette.deep.950}"
+      },
+      "scrollbar-thumb": {
+        "$value": "{_palette.deep.500}"
+      },
+      "shadow-raised": {
+        "$value": "{shadow.dark}"
+      },
+      "scrim": {
+        "$value": "{scrim.dark}"
+      },
+      "tint-cobalt-bg": {
+        "$value": "{_palette.cyan.dim}"
+      },
+      "tint-cobalt-fg": {
+        "$value": "{_palette.cyan.300}"
+      },
+      "tint-indigo-bg": {
+        "$value": "{_palette.sky.dim}"
+      },
+      "tint-indigo-fg": {
+        "$value": "{_palette.sky.300}"
+      },
+      "tint-steel-bg": {
+        "$value": "{_palette.teal.dim}"
+      },
+      "tint-steel-fg": {
+        "$value": "{_palette.teal.300}"
+      },
+      "tint-slate-bg": {
+        "$value": "{_palette.slate.dim}"
+      },
+      "tint-slate-fg": {
+        "$value": "{_palette.slate.300}"
+      },
+      "tint-stone-bg": {
+        "$value": "{_palette.stone.dim}"
+      },
+      "tint-stone-fg": {
+        "$value": "{_palette.stone.300}"
+      }
+    }
+  }
+}

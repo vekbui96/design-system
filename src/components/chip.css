@@ -1,0 +1,78 @@
+/*
+ * Chip: a round, tappable filter or tab. From the Commons homepage tab chips.
+ *   <button class="ui-chip" aria-pressed="true">Label</button>   (a filter)
+ *   <a class="ui-chip is-selected">..</a>                         (the current tab)
+ * Selected = .is-selected, [aria-pressed="true"] or [aria-selected="true"].
+ *
+ * Count: a small number on a chip or tab ("3 need you").
+ *   <span class="ui-count">3</span>
+ */
+
+.ui-chip {
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: var(--tap);
+  height: var(--tap);
+  padding-inline: var(--space-4);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  color: var(--text-muted);
+  font: inherit;
+  font-weight: var(--weight-semibold);
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--duration) var(--ease),
+    color var(--duration) var(--ease);
+}
+
+.ui-chip.is-selected,
+.ui-chip[aria-pressed="true"],
+.ui-chip[aria-selected="true"] {
+  border-color: transparent;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.ui-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.125rem;
+  height: 1.125rem;
+  padding-inline: var(--space-1);
+  border-radius: var(--radius-full);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: calc(var(--text-sm) * 0.8);
+  font-weight: var(--weight-semibold);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+@media (hover: hover) {
+  .ui-chip:hover:not(.is-selected, [aria-pressed="true"], [aria-selected="true"]) {
+    color: var(--text);
+    border-color: var(--line-strong);
+  }
+}
+
+@media (forced-colors: active) {
+  .ui-chip {
+    border-color: ButtonText;
+  }
+  .ui-chip.is-selected,
+  .ui-chip[aria-pressed="true"],
+  .ui-chip[aria-selected="true"] {
+    forced-color-adjust: none;
+    background: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+  }
+}

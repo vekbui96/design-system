@@ -1,0 +1,43 @@
+/*
+ * App mark: the square icon tile beside an app's name. From Commons src/ui/AppMark.
+ * Five tints, each a bg/fg role pair defined by every theme: cobalt, indigo, steel, slate, stone.
+ *   <span class="ui-mark ui-mark--cobalt" aria-hidden="true">U</span>
+ */
+
+.ui-mark {
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  line-height: 1;
+}
+
+.ui-mark--cobalt {
+  background: var(--tint-cobalt-bg);
+  color: var(--tint-cobalt-fg);
+}
+.ui-mark--indigo {
+  background: var(--tint-indigo-bg);
+  color: var(--tint-indigo-fg);
+}
+.ui-mark--steel {
+  background: var(--tint-steel-bg);
+  color: var(--tint-steel-fg);
+}
+.ui-mark--slate {
+  background: var(--tint-slate-bg);
+  color: var(--tint-slate-fg);
+}
+.ui-mark--stone {
+  background: var(--tint-stone-bg);
+  color: var(--tint-stone-fg);
+}
+
+@media (forced-colors: active) {
+  .ui-mark {
+    border: 1px solid CanvasText;
+  }
+}

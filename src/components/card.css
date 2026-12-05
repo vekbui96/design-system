@@ -1,0 +1,8 @@
+/* Card: one raised surface. Never put a card inside a card. From Commons src/ui/Card. */
+
+.ui-card {
+  background: var(--surface);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}

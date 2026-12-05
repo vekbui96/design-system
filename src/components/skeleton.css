@@ -1,0 +1,50 @@
+/*
+ * Loading: skeleton blocks (same geometry as what loads) and a spinner.
+ *   <div class="ui-skeleton" style="width: 70%; height: var(--text-2xl)"></div>
+ *   <span class="ui-spinner" aria-hidden="true"></span>  (inside a busy button)
+ * Give the block its size with layout classes or inline sizes from the scale.
+ */
+
+.ui-skeleton {
+  display: block;
+  min-height: var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  animation: ui-pulse 1.4s var(--ease) infinite alternate;
+}
+
+.ui-spinner {
+  display: inline-block;
+  flex: none;
+  width: var(--space-4);
+  height: var(--space-4);
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: var(--radius-full);
+  animation: ui-spin 0.8s linear infinite;
+}
+
+@keyframes ui-pulse {
+  to {
+    opacity: 0.55;
+  }
+}
+
+@keyframes ui-spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-skeleton,
+  .ui-spinner {
+    animation: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .ui-skeleton {
+    border: var(--hairline) solid CanvasText;
+  }
+}

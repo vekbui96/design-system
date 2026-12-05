@@ -1,0 +1,298 @@
+{
+  "$description": "CardLens v2 (src/v2/tokens.css): a real dark theme over lifted surfaces, ice-blue accent, system fonts.",
+  "$extensions": {
+    "ds.theme": {
+      "lightMirrorsDark": true,
+      "note": "CardLens is dark only. Light mode is not designed: it mirrors dark and is unused."
+    }
+  },
+  "_palette": {
+    "ground": {
+      "sunken": {
+        "$type": "color",
+        "$value": "#080a0f"
+      },
+      "bg": {
+        "$type": "color",
+        "$value": "#0b0e14"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "#141922"
+      },
+      "raised": {
+        "$type": "color",
+        "$value": "#1c2330"
+      }
+    },
+    "edge": {
+      "border": {
+        "$type": "color",
+        "$value": "#2a3444"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "#3d4a5e",
+        "$description": "v2 border-strong; under 3:1 on the surfaces, so line-strong uses fg.dim"
+      }
+    },
+    "fg": {
+      "DEFAULT": {
+        "$type": "color",
+        "$value": "#eef2f7"
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "#9aa7b8"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#6b7787"
+      },
+      "on-accent": {
+        "$type": "color",
+        "$value": "#04121a"
+      }
+    },
+    "ice": {
+      "DEFAULT": {
+        "$type": "color",
+        "$value": "#4cc2ff"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "#7ad4ff"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#1d3a4d"
+      }
+    },
+    "mint": {
+      "DEFAULT": {
+        "$type": "color",
+        "$value": "#6ee7a8"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#12291f"
+      }
+    },
+    "sun": {
+      "DEFAULT": {
+        "$type": "color",
+        "$value": "#ffcf6b"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#2e2614"
+      }
+    },
+    "coral": {
+      "DEFAULT": {
+        "$type": "color",
+        "$value": "#ff7a7a"
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "#ffa3a3"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#331a1c"
+      }
+    },
+    "gold": {
+      "DEFAULT": {
+        "$type": "color",
+        "$value": "#f2c14e"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#2b2412"
+      }
+    },
+    "indigo": {
+      "300": {
+        "$type": "color",
+        "$value": "#aeb2ff"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#262848"
+      }
+    },
+    "steel": {
+      "300": {
+        "$type": "color",
+        "$value": "#9cc0d8"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#1e2b34"
+      }
+    },
+    "slate": {
+      "300": {
+        "$type": "color",
+        "$value": "#c4c8cf"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#272a30"
+      }
+    }
+  },
+  "font": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": [
+        "system-ui",
+        "-apple-system",
+        "Segoe UI",
+        "Roboto",
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ]
+    },
+    "display": {
+      "$type": "fontFamily",
+      "$value": [
+        "system-ui",
+        "-apple-system",
+        "Segoe UI",
+        "Roboto",
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ]
+    },
+    "mono": {
+      "$type": "fontFamily",
+      "$value": [
+        "ui-monospace",
+        "SFMono-Regular",
+        "SF Mono",
+        "Menlo",
+        "Consolas",
+        "monospace"
+      ]
+    }
+  },
+  "shadow": {
+    "dark": {
+      "$type": "shadow",
+      "$value": "0 1px 2px rgb(0 0 0 / 40%), 0 4px 12px rgb(0 0 0 / 30%)"
+    }
+  },
+  "scrim": {
+    "dark": {
+      "$type": "color",
+      "$value": "rgb(0 0 0 / 55%)"
+    }
+  },
+  "modes": {
+    "dark": {
+      "bg": {
+        "$value": "{_palette.ground.bg}"
+      },
+      "surface": {
+        "$value": "{_palette.ground.surface}"
+      },
+      "surface-2": {
+        "$value": "{_palette.ground.raised}"
+      },
+      "text": {
+        "$value": "{_palette.fg.DEFAULT}"
+      },
+      "text-muted": {
+        "$value": "{_palette.fg.muted}"
+      },
+      "line": {
+        "$value": "{_palette.edge.border}"
+      },
+      "line-strong": {
+        "$value": "{_palette.fg.dim}"
+      },
+      "accent": {
+        "$value": "{_palette.ice.DEFAULT}"
+      },
+      "accent-hover": {
+        "$value": "{_palette.ice.strong}"
+      },
+      "accent-soft": {
+        "$value": "{_palette.ice.dim}"
+      },
+      "on-accent": {
+        "$value": "{_palette.fg.on-accent}"
+      },
+      "focus": {
+        "$value": "{_palette.ice.strong}"
+      },
+      "ok": {
+        "$value": "{_palette.mint.DEFAULT}"
+      },
+      "ok-bg": {
+        "$value": "{_palette.mint.dim}"
+      },
+      "warn": {
+        "$value": "{_palette.sun.DEFAULT}"
+      },
+      "warn-bg": {
+        "$value": "{_palette.sun.dim}"
+      },
+      "danger": {
+        "$value": "{_palette.coral.DEFAULT}"
+      },
+      "danger-hover": {
+        "$value": "{_palette.coral.strong}"
+      },
+      "danger-bg": {
+        "$value": "{_palette.coral.dim}"
+      },
+      "on-danger": {
+        "$value": "{_palette.ground.bg}"
+      },
+      "scrollbar-thumb": {
+        "$value": "{_palette.edge.strong}"
+      },
+      "shadow-raised": {
+        "$value": "{shadow.dark}"
+      },
+      "scrim": {
+        "$value": "{scrim.dark}"
+      },
+      "tint-cobalt-bg": {
+        "$value": "{_palette.ice.dim}"
+      },
+      "tint-cobalt-fg": {
+        "$value": "{_palette.ice.strong}"
+      },
+      "tint-indigo-bg": {
+        "$value": "{_palette.indigo.dim}"
+      },
+      "tint-indigo-fg": {
+        "$value": "{_palette.indigo.300}"
+      },
+      "tint-steel-bg": {
+        "$value": "{_palette.steel.dim}"
+      },
+      "tint-steel-fg": {
+        "$value": "{_palette.steel.300}"
+      },
+      "tint-slate-bg": {
+        "$value": "{_palette.slate.dim}"
+      },
+      "tint-slate-fg": {
+        "$value": "{_palette.slate.300}"
+      },
+      "tint-stone-bg": {
+        "$value": "{_palette.gold.dim}"
+      },
+      "tint-stone-fg": {
+        "$value": "{_palette.gold.DEFAULT}"
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+/*
+ * List and ListRow: rows divided by lines, never cards. From Commons src/ui/ListRow.
+ *   <ul class="ui-list"><li class="ui-listrow">
+ *     <a class="ui-listrow__link" href="..">           (or <button class="ui-listrow__link">)
+ *       <span class="ui-mark ui-mark--cobalt">U</span>  (optional; without it add --no-mark)
+ *       <span class="ui-listrow__text"><span class="ui-listrow__title">..</span>
+ *         <span class="ui-listrow__desc">..</span></span>
+ *       <span class="ui-listrow__end">..<span class="ui-listrow__arrow">→</span></span>
+ *     </a></li></ul>
+ * The end slot is optional; a bare .ui-listrow__arrow works too.
+ */
+
+.ui-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ui-listrow {
+  border-bottom: var(--hairline) solid var(--line);
+}
+
+/* A list whose first row also gets a line above it. */
+.ui-list--ruled {
+  border-top: var(--hairline) solid var(--line);
+}
+
+.ui-listrow__link {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 4.5rem;
+  padding: var(--space-3) var(--space-2);
+  margin-inline: calc(-1 * var(--space-2));
+  border-radius: var(--radius);
+  color: inherit;
+  text-decoration: none;
+}
+
+.ui-listrow__link--no-mark {
+  grid-template-columns: 1fr auto;
+}
+
+/* The same row as a <button> (opens a detail view instead of a URL). */
+button.ui-listrow__link {
+  width: calc(100% + 2 * var(--space-2));
+  border: 0;
+  background: transparent;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.ui-listrow__text {
+  display: grid;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.ui-listrow__title {
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-md);
+  line-height: var(--leading-tight);
+  overflow-wrap: anywhere;
+}
+
+.ui-listrow__desc {
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.ui-listrow__end {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.ui-listrow__arrow {
+  color: var(--text-muted);
+  font-size: var(--text-md);
+  transition:
+    transform var(--duration) var(--ease),
+    color var(--duration) var(--ease);
+}
+
+@media (hover: hover) {
+  .ui-listrow__link:hover .ui-listrow__title,
+  .ui-listrow__link:hover .ui-listrow__arrow {
+    color: var(--accent);
+  }
+  .ui-listrow__link:hover .ui-listrow__arrow {
+    transform: translateX(0.1875rem);
+  }
+}
