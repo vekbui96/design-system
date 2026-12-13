@@ -1,0 +1,387 @@
+{
+  "$description": "Riftbound: dark first (dark only), for the Riftbound Matchup Companion and any app that sets it on its own subtree (dist/scoped/riftbound.css). Deep ink-navy surfaces, warm parchment text, a gold accent. Original values, not Riot assets.",
+  "$extensions": {
+    "ds.theme": {
+      "lightMirrorsDark": true,
+      "note": "Dark only by design: light mirrors dark, so the app keeps its look under a light page."
+    }
+  },
+  "_palette": {
+    "ink": {
+      "500": {
+        "$type": "color",
+        "$value": "#67738c"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#2a3449"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#1a2233"
+      },
+      "850": {
+        "$type": "color",
+        "$value": "#121827"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#0b0f19"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#070a12"
+      }
+    },
+    "parchment": {
+      "100": {
+        "$type": "color",
+        "$value": "#efe7d4"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#aab1c0"
+      }
+    },
+    "gold": {
+      "200": {
+        "$type": "color",
+        "$value": "#f0d593"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#e2bf6a"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#2b2413"
+      }
+    },
+    "jade": {
+      "300": {
+        "$type": "color",
+        "$value": "#6fcf97"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#13291d"
+      }
+    },
+    "amber": {
+      "300": {
+        "$type": "color",
+        "$value": "#f2b65a"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#2f2410"
+      }
+    },
+    "ember": {
+      "200": {
+        "$type": "color",
+        "$value": "#ffb0a5"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#ff8a7a"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#361b1c"
+      }
+    },
+    "cobalt": {
+      "200": {
+        "$type": "color",
+        "$value": "#a8c0ff"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#1c2945"
+      }
+    },
+    "indigo": {
+      "300": {
+        "$type": "color",
+        "$value": "#aeb2ff"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#262848"
+      }
+    },
+    "steel": {
+      "300": {
+        "$type": "color",
+        "$value": "#9cc0d8"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#1e2b34"
+      }
+    },
+    "slate": {
+      "300": {
+        "$type": "color",
+        "$value": "#c4c8cf"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#272a30"
+      }
+    },
+    "stone": {
+      "300": {
+        "$type": "color",
+        "$value": "#cfc9bc"
+      },
+      "dim": {
+        "$type": "color",
+        "$value": "#2a2824"
+      }
+    }
+  },
+  "font": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": [
+        "Source Sans 3",
+        "Source Sans 3 Fallback Win",
+        "Source Sans 3 Fallback Apple",
+        "Segoe UI",
+        "-apple-system",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "display": {
+      "$type": "fontFamily",
+      "$value": [
+        "Newsreader",
+        "Newsreader Fallback Win",
+        "Newsreader Fallback Apple",
+        "Georgia",
+        "Times New Roman",
+        "serif"
+      ]
+    },
+    "mono": {
+      "$type": "fontFamily",
+      "$value": [
+        "JetBrains Mono",
+        "JetBrains Mono Fallback Win",
+        "JetBrains Mono Fallback Apple",
+        "ui-monospace",
+        "Cascadia Mono",
+        "Consolas",
+        "monospace"
+      ]
+    }
+  },
+  "shadow": {
+    "ink": {
+      "$type": "shadow",
+      "$value": "0 1px 2px rgb(0 0 0 / 0.5), 0 10px 28px rgb(0 0 0 / 0.5)"
+    }
+  },
+  "scrim": {
+    "ink": {
+      "$type": "color",
+      "$value": "rgb(3 5 10 / 0.7)"
+    }
+  },
+  "modes": {
+    "dark": {
+      "bg": {
+        "$value": "{_palette.ink.900}"
+      },
+      "surface": {
+        "$value": "{_palette.ink.850}"
+      },
+      "surface-2": {
+        "$value": "{_palette.ink.800}"
+      },
+      "text": {
+        "$value": "{_palette.parchment.100}"
+      },
+      "text-muted": {
+        "$value": "{_palette.parchment.300}"
+      },
+      "line": {
+        "$value": "{_palette.ink.700}"
+      },
+      "line-strong": {
+        "$value": "{_palette.ink.500}"
+      },
+      "accent": {
+        "$value": "{_palette.gold.300}"
+      },
+      "accent-hover": {
+        "$value": "{_palette.gold.200}"
+      },
+      "accent-soft": {
+        "$value": "{_palette.gold.dim}"
+      },
+      "on-accent": {
+        "$value": "{_palette.ink.950}"
+      },
+      "focus": {
+        "$value": "{_palette.gold.200}"
+      },
+      "ok": {
+        "$value": "{_palette.jade.300}"
+      },
+      "ok-bg": {
+        "$value": "{_palette.jade.dim}"
+      },
+      "warn": {
+        "$value": "{_palette.amber.300}"
+      },
+      "warn-bg": {
+        "$value": "{_palette.amber.dim}"
+      },
+      "danger": {
+        "$value": "{_palette.ember.300}"
+      },
+      "danger-hover": {
+        "$value": "{_palette.ember.200}"
+      },
+      "danger-bg": {
+        "$value": "{_palette.ember.dim}"
+      },
+      "on-danger": {
+        "$value": "{_palette.ink.950}"
+      },
+      "scrollbar-thumb": {
+        "$value": "{_palette.ink.500}"
+      },
+      "shadow-raised": {
+        "$value": "{shadow.ink}"
+      },
+      "scrim": {
+        "$value": "{scrim.ink}"
+      },
+      "tint-cobalt-bg": {
+        "$value": "{_palette.cobalt.dim}"
+      },
+      "tint-cobalt-fg": {
+        "$value": "{_palette.cobalt.200}"
+      },
+      "tint-indigo-bg": {
+        "$value": "{_palette.indigo.dim}"
+      },
+      "tint-indigo-fg": {
+        "$value": "{_palette.indigo.300}"
+      },
+      "tint-steel-bg": {
+        "$value": "{_palette.steel.dim}"
+      },
+      "tint-steel-fg": {
+        "$value": "{_palette.steel.300}"
+      },
+      "tint-slate-bg": {
+        "$value": "{_palette.slate.dim}"
+      },
+      "tint-slate-fg": {
+        "$value": "{_palette.slate.300}"
+      },
+      "tint-stone-bg": {
+        "$value": "{_palette.stone.dim}"
+      },
+      "tint-stone-fg": {
+        "$value": "{_palette.stone.300}"
+      },
+      "domain-fury": {
+        "$value": "#f0705f"
+      },
+      "domain-fury-soft": {
+        "$value": "#3a1c1a"
+      },
+      "domain-fury-fg": {
+        "$value": "#ffb4a8"
+      },
+      "domain-calm": {
+        "$value": "#4fbf82"
+      },
+      "domain-calm-soft": {
+        "$value": "#14301f"
+      },
+      "domain-calm-fg": {
+        "$value": "#a2e2bc"
+      },
+      "domain-mind": {
+        "$value": "#6ca6f5"
+      },
+      "domain-mind-soft": {
+        "$value": "#172a45"
+      },
+      "domain-mind-fg": {
+        "$value": "#b6d2fb"
+      },
+      "domain-body": {
+        "$value": "#f0964c"
+      },
+      "domain-body-soft": {
+        "$value": "#38240f"
+      },
+      "domain-body-fg": {
+        "$value": "#fbc89c"
+      },
+      "domain-chaos": {
+        "$value": "#b48bf0"
+      },
+      "domain-chaos-soft": {
+        "$value": "#2c1f42"
+      },
+      "domain-chaos-fg": {
+        "$value": "#dac6fa"
+      },
+      "domain-order": {
+        "$value": "#dcbb45"
+      },
+      "domain-order-soft": {
+        "$value": "#322a10"
+      },
+      "domain-order-fg": {
+        "$value": "#f2dd92"
+      },
+      "threat-critical": {
+        "$value": "#ff7093"
+      },
+      "threat-critical-bg": {
+        "$value": "#ff7093"
+      },
+      "threat-critical-fg": {
+        "$value": "#1a0610"
+      },
+      "threat-high": {
+        "$value": "#ffa45c"
+      },
+      "threat-high-bg": {
+        "$value": "#47230b"
+      },
+      "threat-high-fg": {
+        "$value": "#ffb87f"
+      },
+      "threat-medium": {
+        "$value": "#e9cc5e"
+      },
+      "threat-medium-bg": {
+        "$value": "#322a0f"
+      },
+      "threat-medium-fg": {
+        "$value": "#efd77c"
+      },
+      "threat-low": {
+        "$value": "#9dbbd2"
+      },
+      "threat-low-bg": {
+        "$value": "#1e2a35"
+      },
+      "threat-low-fg": {
+        "$value": "#adc6da"
+      }
+    }
+  }
+}

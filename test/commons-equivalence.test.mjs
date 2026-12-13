@@ -8,11 +8,13 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
-import { ROOT } from "../scripts/lib.mjs";
+import { ROLES_SINCE_1_0, ROOT } from "../scripts/lib.mjs";
 import { computed, read } from "./helpers.mjs";
 
 const ours = read("dist/tokens.css") + "\n" + read("dist/themes/commons.css");
 const MODES = ["light", "dark-forced", "dark-system", "light-forced"];
+// Roles added after 1.0.0 are additive: Commons' original file never had them, so they may be extra.
+const ADDED = new Set(ROLES_SINCE_1_0.map((r) => `--${r}`));
 
 // A font stack's quotes are syntax, not value: "Newsreader" and Newsreader are the same family.
 const same = (name, a, b) =>
@@ -33,7 +35,7 @@ function diff(theirs) {
         if (!b.vars.has(n)) problems.push(`${where}: ${n} missing`);
         else if (!same(n, b.vars.get(n), v)) problems.push(`${where}: ${n} is ${b.vars.get(n)}, Commons has ${v}`);
       }
-      for (const n of b.vars.keys()) if (!a.vars.has(n)) problems.push(`${where}: ${n} is extra`);
+      for (const n of b.vars.keys()) if (!a.vars.has(n) && !ADDED.has(n)) problems.push(`${where}: ${n} is extra`);
     }
   }
   return problems;
@@ -53,6 +55,13 @@ test("commons theme vs the live Commons checkout (warns when Commons has moved o
     t.diagnostic(`Commons tokens.css differs from the commons theme:\n  ${problems.join("\n  ")}`);
     console.warn("WARNING: Commons' live tokens.css differs from the commons theme (see diagnostics)");
   }
+});
+
+test("roles added since 1.0.0 are the only extras allowed", () => {
+  assert.ok(ADDED.size > 0);
+  for (const n of ADDED) assert.ok(computed(ours, "light").vars.has(n), n);
+  const theirs = read("test/fixtures/commons-tokens.css");
+  for (const n of ADDED) assert.ok(!computed(theirs, "light").vars.has(n), `${n} is not new`);
 });
 
 test("the checker notices a changed value", () => {

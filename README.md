@@ -8,6 +8,7 @@ component styles are the same everywhere; each site's theme sets its palette, ac
 | `commons` | Commons, the Ops dashboard, NFC controls | light + dark | Source Sans 3, Newsreader, JetBrains Mono (self-hosted) |
 | `portfolio` | the portfolio site | light + dark | Space Grotesk, Space Mono (self-hosted) |
 | `cardlens` | CardLens | dark only (light mirrors dark, unused) | system fonts |
+| `riftbound` | the Riftbound Matchup Companion (a Commons app, on its own subtree) | dark only, by design | the commons stacks (Source Sans 3, Newsreader, JetBrains Mono) |
 
 Everything a site needs is built into `dist/` and committed, so a site installs a tag and imports CSS.
 No build step, no runtime dependency.
@@ -15,10 +16,10 @@ No build step, no runtime dependency.
 ## Use it on a site
 
 ```sh
-npm install github:vekbui96/design-system#v1.0.0
+npm install github:vekbui96/design-system#v1.1.0
 ```
 
-That pins the tag in `package.json` (`"@vekbui96/design-system": "github:vekbui96/design-system#v1.0.0"`).
+That pins the tag in `package.json` (`"@vekbui96/design-system": "github:vekbui96/design-system#v1.1.0"`).
 Import, in this order:
 
 ```js
@@ -45,6 +46,30 @@ Then use the classes. The framework wrappers stay thin: they only put the right 
 
 Light and dark: the theme follows `prefers-color-scheme`; `<html data-theme="light|dark">` forces one.
 Both dark selectors are generated from one definition.
+
+### A theme on one subtree (scoped themes, 1.1.0)
+
+Any theme can also apply to one element and everything inside it, while the rest of the page keeps the
+site's theme. Import the scoped file after the site's theme, then set `data-theme` on the subtree's root:
+
+```js
+import "@vekbui96/design-system/scoped/riftbound.css"; // dist/scoped/<theme>.css, one per theme
+```
+
+```html
+<div data-theme="riftbound">...</div>              <!-- an app with its own theme -->
+<section data-theme="portfolio dark">...</section>  <!-- a dark section on a light page -->
+<section data-theme="portfolio light">...</section> <!-- a light section on a dark page -->
+```
+
+- `data-theme` holds words: the theme's name, plus `dark` or `light` to force a mode on that subtree.
+  Without a mode word the subtree follows the page (`<html data-theme>`, then the system setting).
+  A dark-only theme (cardlens, riftbound) is dark in every case.
+- The scope root re-declares the theme's primitives and every role, and sets `color`, `background-color`
+  and `font-family` from them (those were already computed on `<body>` from the page theme).
+- Load the theme's fonts if it has its own (`fonts/portfolio.css`); riftbound uses the commons fonts.
+- Opt-in: nothing changes on a page that does not import a `scoped/` file. `<html data-theme="light|dark">`
+  works as before.
 
 Code that cannot read CSS (canvas, charts, emails) can import resolved values:
 
@@ -75,6 +100,16 @@ Components and sites use only these (never a theme's primitives such as `--paper
 `--scrim`, and the five icon tints `--tint-{cobalt,indigo,steel,slate,stone}-{bg,fg}`; plus the theme fonts
 `--font-sans`, `--font-display`, `--font-mono`.
 
+Added in 1.1.0, in every theme and mode:
+
+- **Domain colours**, one family per Riftbound domain (`fury`, `calm`, `mind`, `body`, `chaos`, `order`, the
+  names in the app's card data): `--domain-<d>` (the solid colour, for edges, dots and borders; at least 3:1 on
+  every surface), `--domain-<d>-soft` (a fill) and `--domain-<d>-fg` (text on the fill or on any surface;
+  4.5:1). Original colours that evoke each domain, not copied from Riot's assets.
+- **Threat levels** `critical`, `high`, `medium`, `low`, separate from the ok/warn/danger status roles:
+  `--threat-<l>` (the ink, as text or an edge on any surface; 4.5:1), `--threat-<l>-bg` (the badge fill; filled
+  for critical, soft for the rest) and `--threat-<l>-fg` (text on that fill).
+
 ### Components
 
 | Component | Classes |
@@ -85,10 +120,11 @@ Components and sites use only these (never a theme's primitives such as `--paper
 | Card | `ui-card` |
 | List row | `ui-list` (`--ruled`), `ui-listrow`, `__link` (`<a>` or `<button>`, `--no-mark`), `__text`, `__title`, `__desc`, `__end`, `__arrow` |
 | App mark | `ui-mark` + `--cobalt` / `--indigo` / `--steel` / `--slate` / `--stone` |
-| Badge | `ui-badge` (+ `--sm`, `--ok`, `--warn`, `--danger`) |
-| Chip, count | `ui-chip` (selected: `.is-selected`, `aria-pressed`, `aria-selected`), `ui-count` |
+| Badge | `ui-badge` (+ `--sm`, `--ok`, `--warn`, `--danger`, `--neutral`; threat `--threat-critical` / `--threat-high` / `--threat-medium` / `--threat-low`; domain `--domain-fury` / `-calm` / `-mind` / `-body` / `-chaos` / `-order`; `--outline`, `--dashed`, combined with any tone) |
+| Chip, count | `ui-chip` (+ `--dashed`; selected: `.is-selected`, `aria-pressed`, `aria-selected`), `ui-count` |
 | Tabs | `ui-tabs` (a row of `ui-chip role="tab"`) |
-| Segmented control | `ui-segmented`, `__option[aria-pressed]` |
+| Segmented control | `ui-segmented` (+ `--lg`: 44px options on every pointer; the default stays 36px with a mouse), `__option[aria-pressed]` |
+| Disclosure | `ui-disclosure` (+ `--quiet`), `__summary` (a `<summary>`, or a `<button aria-expanded>`), `__body`; the arrow turns when open |
 | Switch | `ui-switch`, `__input` (a checkbox with `role="switch"`), `__label` |
 | Dialog, sheet | `ui-dialog` (+ `--sheet`), `__body`, `__title`, `__text`, `__actions` |
 | Toast | `ui-toast-region`, `ui-toast` (+ `--ok` / `--warn` / `--danger`), `__message`, `__close` |
@@ -101,6 +137,7 @@ and a forced-colors (Windows High Contrast) treatment. The Storybook shows each 
 
 ## Change a token
 
+0. See `CHANGELOG.md` for what each release added.
 1. Edit the DTCG JSON in `tokens/`: `base.tokens.json` for the shared scale, `themes/<name>.tokens.json`
    for a theme. A theme has `_palette` (its primitives), `font`, `shadow`, `scrim` and `modes.light` /
    `modes.dark` (the roles, as aliases such as `"{_palette.paper.100}"`). Names: the path joined with `-`;
@@ -135,7 +172,7 @@ never restyle a component locally; a documented exception lives in that site's g
 `npm run build-storybook` writes `storybook-static/` (gitignored) with relative asset paths, so it works
 from any folder, such as `/components/design-system/` in the private component library. Pinned:
 Storybook 10.6.10 with the HTML renderer (`@storybook/html-vite`), plain HTML stories in `stories/`.
-Toolbar: Theme (commons, portfolio, cardlens) and Mode (light, dark, system); each component's
+Toolbar: Theme (commons, portfolio, cardlens, riftbound) and Mode (light, dark, system); each component's
 "All themes" story shows every theme and mode side by side.
 
 ## Development
