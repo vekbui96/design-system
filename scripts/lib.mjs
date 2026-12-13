@@ -23,6 +23,18 @@ export const ROOT = fileURLToPath(new URL("..", import.meta.url));
 
 /** Every semantic role a theme must define, in light and dark. Components use only these. */
 export const TINTS = /** @type {const} */ (["cobalt", "indigo", "steel", "slate", "stone"]);
+/** DS-2 (1.1.0): one colour family per Riftbound domain, named as in the app's card data. */
+export const DOMAINS = /** @type {const} */ (["fury", "calm", "mind", "body", "chaos", "order"]);
+/** DS-3 (1.1.0): threat levels, separate from the ok / warn / danger status roles. */
+export const THREATS = /** @type {const} */ (["critical", "high", "medium", "low"]);
+/**
+ * Roles added after 1.0.0, all additive. Every theme defines them; the commons theme's
+ * equivalence with Commons' original tokens.css allows exactly these as extras.
+ */
+export const ROLES_SINCE_1_0 = [
+  ...DOMAINS.flatMap((d) => [`domain-${d}`, `domain-${d}-soft`, `domain-${d}-fg`]),
+  ...THREATS.flatMap((t) => [`threat-${t}`, `threat-${t}-bg`, `threat-${t}-fg`]),
+];
 export const ROLES = [
   "bg",
   "surface",
@@ -48,6 +60,7 @@ export const ROLES = [
   "shadow-raised",
   "scrim",
   ...TINTS.flatMap((t) => [`tint-${t}-bg`, `tint-${t}-fg`]),
+  ...ROLES_SINCE_1_0,
 ];
 /** Theme-level tokens that are not colour roles but are still per theme. */
 export const THEME_FONTS = ["font-sans", "font-display", "font-mono"];

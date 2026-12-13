@@ -374,6 +374,96 @@
       },
       "tint-stone-fg": {
         "$value": "{_palette.stone.700}"
+      },
+      "domain-fury": {
+        "$value": "#c8372d"
+      },
+      "domain-fury-soft": {
+        "$value": "#f9e1dc"
+      },
+      "domain-fury-fg": {
+        "$value": "#9b2118"
+      },
+      "domain-calm": {
+        "$value": "#2d8a58"
+      },
+      "domain-calm-soft": {
+        "$value": "#dcefe3"
+      },
+      "domain-calm-fg": {
+        "$value": "#1c6a40"
+      },
+      "domain-mind": {
+        "$value": "#2f6dc4"
+      },
+      "domain-mind-soft": {
+        "$value": "#dde8f7"
+      },
+      "domain-mind-fg": {
+        "$value": "#1d4f98"
+      },
+      "domain-body": {
+        "$value": "#c25e14"
+      },
+      "domain-body-soft": {
+        "$value": "#f8e5d4"
+      },
+      "domain-body-fg": {
+        "$value": "#94450c"
+      },
+      "domain-chaos": {
+        "$value": "#8a4cc4"
+      },
+      "domain-chaos-soft": {
+        "$value": "#ece2f6"
+      },
+      "domain-chaos-fg": {
+        "$value": "#6a3199"
+      },
+      "domain-order": {
+        "$value": "#a07c08"
+      },
+      "domain-order-soft": {
+        "$value": "#f5ecc9"
+      },
+      "domain-order-fg": {
+        "$value": "#715700"
+      },
+      "threat-critical": {
+        "$value": "#8c1238"
+      },
+      "threat-critical-bg": {
+        "$value": "#8c1238"
+      },
+      "threat-critical-fg": {
+        "$value": "#ffffff"
+      },
+      "threat-high": {
+        "$value": "#a63c00"
+      },
+      "threat-high-bg": {
+        "$value": "#fdd8bf"
+      },
+      "threat-high-fg": {
+        "$value": "#853000"
+      },
+      "threat-medium": {
+        "$value": "#7a5d00"
+      },
+      "threat-medium-bg": {
+        "$value": "#f3eec0"
+      },
+      "threat-medium-fg": {
+        "$value": "#625000"
+      },
+      "threat-low": {
+        "$value": "#3c5a70"
+      },
+      "threat-low-bg": {
+        "$value": "#e1e9ef"
+      },
+      "threat-low-fg": {
+        "$value": "#34505f"
       }
     },
     "dark": {
@@ -475,6 +565,96 @@
       },
       "tint-stone-fg": {
         "$value": "{_palette.stone.300}"
+      },
+      "domain-fury": {
+        "$value": "#f0705f"
+      },
+      "domain-fury-soft": {
+        "$value": "#3a1c1a"
+      },
+      "domain-fury-fg": {
+        "$value": "#ffb4a8"
+      },
+      "domain-calm": {
+        "$value": "#4fbf82"
+      },
+      "domain-calm-soft": {
+        "$value": "#14301f"
+      },
+      "domain-calm-fg": {
+        "$value": "#a2e2bc"
+      },
+      "domain-mind": {
+        "$value": "#6ca6f5"
+      },
+      "domain-mind-soft": {
+        "$value": "#172a45"
+      },
+      "domain-mind-fg": {
+        "$value": "#b6d2fb"
+      },
+      "domain-body": {
+        "$value": "#f0964c"
+      },
+      "domain-body-soft": {
+        "$value": "#38240f"
+      },
+      "domain-body-fg": {
+        "$value": "#fbc89c"
+      },
+      "domain-chaos": {
+        "$value": "#b48bf0"
+      },
+      "domain-chaos-soft": {
+        "$value": "#2c1f42"
+      },
+      "domain-chaos-fg": {
+        "$value": "#dac6fa"
+      },
+      "domain-order": {
+        "$value": "#dcbb45"
+      },
+      "domain-order-soft": {
+        "$value": "#322a10"
+      },
+      "domain-order-fg": {
+        "$value": "#f2dd92"
+      },
+      "threat-critical": {
+        "$value": "#ff7093"
+      },
+      "threat-critical-bg": {
+        "$value": "#ff7093"
+      },
+      "threat-critical-fg": {
+        "$value": "#1a0610"
+      },
+      "threat-high": {
+        "$value": "#ffa45c"
+      },
+      "threat-high-bg": {
+        "$value": "#47230b"
+      },
+      "threat-high-fg": {
+        "$value": "#ffb87f"
+      },
+      "threat-medium": {
+        "$value": "#e9cc5e"
+      },
+      "threat-medium-bg": {
+        "$value": "#322a0f"
+      },
+      "threat-medium-fg": {
+        "$value": "#efd77c"
+      },
+      "threat-low": {
+        "$value": "#9dbbd2"
+      },
+      "threat-low-bg": {
+        "$value": "#1e2a35"
+      },
+      "threat-low-fg": {
+        "$value": "#adc6da"
       }
     }
   }

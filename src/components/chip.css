@@ -41,6 +41,12 @@
   color: var(--accent);
 }
 
+/* Dashed (1.1.0): a chip for a different kind of content, e.g. AI analysis. Unselected only. */
+.ui-chip--dashed:not(.is-selected, [aria-pressed="true"], [aria-selected="true"]) {
+  border-style: dashed;
+  border-color: var(--line-strong);
+}
+
 .ui-count {
   display: inline-grid;
   place-items: center;

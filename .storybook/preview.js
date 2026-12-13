@@ -4,12 +4,15 @@ import "../dist/tokens.css";
 import "../dist/base.css";
 import "../dist/components.css";
 import "../stories/generated/scoped-themes.css";
+import "../dist/scoped/riftbound.css";
+import "../dist/scoped/portfolio.css";
 import "./preview.css";
 import commons from "../dist/themes/commons.css?inline";
 import portfolio from "../dist/themes/portfolio.css?inline";
 import cardlens from "../dist/themes/cardlens.css?inline";
+import riftbound from "../dist/themes/riftbound.css?inline";
 
-const THEMES = { commons, portfolio, cardlens };
+const THEMES = { commons, portfolio, cardlens, riftbound };
 
 /** One site theme on :root at a time (as on a real site), plus light / dark / system. */
 function apply(theme, mode) {
@@ -38,6 +41,7 @@ const preview = {
           { value: "commons", title: "Commons (Ops, NFC controls)" },
           { value: "portfolio", title: "Portfolio" },
           { value: "cardlens", title: "CardLens (dark only)" },
+          { value: "riftbound", title: "Riftbound (dark only)" },
         ],
         dynamicTitle: true,
       },

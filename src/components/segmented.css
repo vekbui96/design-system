@@ -3,6 +3,7 @@
  * From Commons src/ui/ThemeToggle.
  *   <div class="ui-segmented" role="group" aria-label="Theme">
  *     <button class="ui-segmented__option" aria-pressed="true">Light</button> ...
+ * ui-segmented--lg: 44px options everywhere (the default is 36px with a fine pointer).
  */
 
 .ui-segmented {
@@ -31,6 +32,11 @@
 .ui-segmented__option[aria-pressed="true"] {
   background: var(--accent);
   color: var(--on-accent);
+}
+
+/* Large (1.1.0, opt-in): the full 44px tap height on every pointer, e.g. game controls. */
+.ui-segmented--lg .ui-segmented__option {
+  min-height: var(--tap);
 }
 
 /* Keep the full 44px hit area on touch screens. */

@@ -292,6 +292,96 @@
       },
       "tint-stone-fg": {
         "$value": "{_palette.gold.DEFAULT}"
+      },
+      "domain-fury": {
+        "$value": "#f0705f"
+      },
+      "domain-fury-soft": {
+        "$value": "#3a1c1a"
+      },
+      "domain-fury-fg": {
+        "$value": "#ffb4a8"
+      },
+      "domain-calm": {
+        "$value": "#4fbf82"
+      },
+      "domain-calm-soft": {
+        "$value": "#14301f"
+      },
+      "domain-calm-fg": {
+        "$value": "#a2e2bc"
+      },
+      "domain-mind": {
+        "$value": "#6ca6f5"
+      },
+      "domain-mind-soft": {
+        "$value": "#172a45"
+      },
+      "domain-mind-fg": {
+        "$value": "#b6d2fb"
+      },
+      "domain-body": {
+        "$value": "#f0964c"
+      },
+      "domain-body-soft": {
+        "$value": "#38240f"
+      },
+      "domain-body-fg": {
+        "$value": "#fbc89c"
+      },
+      "domain-chaos": {
+        "$value": "#b48bf0"
+      },
+      "domain-chaos-soft": {
+        "$value": "#2c1f42"
+      },
+      "domain-chaos-fg": {
+        "$value": "#dac6fa"
+      },
+      "domain-order": {
+        "$value": "#dcbb45"
+      },
+      "domain-order-soft": {
+        "$value": "#322a10"
+      },
+      "domain-order-fg": {
+        "$value": "#f2dd92"
+      },
+      "threat-critical": {
+        "$value": "#ff7093"
+      },
+      "threat-critical-bg": {
+        "$value": "#ff7093"
+      },
+      "threat-critical-fg": {
+        "$value": "#1a0610"
+      },
+      "threat-high": {
+        "$value": "#ffa45c"
+      },
+      "threat-high-bg": {
+        "$value": "#47230b"
+      },
+      "threat-high-fg": {
+        "$value": "#ffb87f"
+      },
+      "threat-medium": {
+        "$value": "#e9cc5e"
+      },
+      "threat-medium-bg": {
+        "$value": "#322a0f"
+      },
+      "threat-medium-fg": {
+        "$value": "#efd77c"
+      },
+      "threat-low": {
+        "$value": "#9dbbd2"
+      },
+      "threat-low-bg": {
+        "$value": "#1e2a35"
+      },
+      "threat-low-fg": {
+        "$value": "#adc6da"
       }
     }
   }
