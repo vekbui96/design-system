@@ -3,7 +3,7 @@
 Every release is a git tag (`vX.Y.Z`); sites pin it as `github:vekbui96/design-system#vX.Y.Z`.
 Semver: a renamed class or role is major, a new component, role or theme is minor, a value fix is patch.
 
-## 1.2.0 - not released
+## 1.2.0 - 2026-12-23
 
 Additive and opt-in: a site that moves its pin from 1.1.0 looks the same until it imports one of the new files.
 For the private Commons homepage ("The Hand": apps as a fanned hand of cards on a table).
