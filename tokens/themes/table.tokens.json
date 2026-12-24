@@ -1,0 +1,556 @@
+{
+  "$description": "Table: a deep cobalt card table with white text and a yellow focus ring. For one subtree (dist/scoped/table.css), with playing-card on top of it.",
+  "$extensions": {
+    "ds.theme": {
+      "scopeOnly": true,
+      "note": "Use it scoped. Not a site theme."
+    }
+  },
+  "font": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": [
+        "Source Sans 3",
+        "Source Sans 3 Fallback Win",
+        "Source Sans 3 Fallback Apple",
+        "Segoe UI",
+        "-apple-system",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "display": {
+      "$type": "fontFamily",
+      "$value": [
+        "Grenze",
+        "Newsreader Fallback Win",
+        "Newsreader Fallback Apple",
+        "Georgia",
+        "Times New Roman",
+        "serif"
+      ]
+    },
+    "mono": {
+      "$type": "fontFamily",
+      "$value": [
+        "JetBrains Mono",
+        "JetBrains Mono Fallback Win",
+        "JetBrains Mono Fallback Apple",
+        "ui-monospace",
+        "Cascadia Mono",
+        "Consolas",
+        "monospace"
+      ]
+    }
+  },
+  "modes": {
+    "light": {
+      "bg": {
+        "$type": "color",
+        "$value": "#2340c9"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "#2b4ad6"
+      },
+      "surface-2": {
+        "$type": "color",
+        "$value": "#1a319f"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "text-muted": {
+        "$type": "color",
+        "$value": "#d6deff"
+      },
+      "line": {
+        "$type": "color",
+        "$value": "#5f78e6"
+      },
+      "line-strong": {
+        "$type": "color",
+        "$value": "#b9c5fb"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#fffaf0"
+      },
+      "accent-hover": {
+        "$type": "color",
+        "$value": "#ffe9b0"
+      },
+      "accent-soft": {
+        "$type": "color",
+        "$value": "#152a8c"
+      },
+      "on-accent": {
+        "$type": "color",
+        "$value": "#17142b"
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "#ffc93c"
+      },
+      "ok": {
+        "$type": "color",
+        "$value": "#a3e0bc"
+      },
+      "ok-bg": {
+        "$type": "color",
+        "$value": "#13291d"
+      },
+      "warn": {
+        "$type": "color",
+        "$value": "#f6cc8c"
+      },
+      "warn-bg": {
+        "$type": "color",
+        "$value": "#2f2410"
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "#ffc5bd"
+      },
+      "danger-hover": {
+        "$type": "color",
+        "$value": "#ffb0a5"
+      },
+      "danger-bg": {
+        "$type": "color",
+        "$value": "#361b1c"
+      },
+      "on-danger": {
+        "$type": "color",
+        "$value": "#17142b"
+      },
+      "scrollbar-thumb": {
+        "$type": "color",
+        "$value": "#b9c5fb"
+      },
+      "shadow-raised": {
+        "$type": "shadow",
+        "$value": "0 1px 2px rgb(8 8 40 / 0.3), 0 10px 22px rgb(8 8 40 / 0.38)"
+      },
+      "scrim": {
+        "$type": "color",
+        "$value": "rgb(8 8 40 / 0.6)"
+      },
+      "tint-cobalt-bg": {
+        "$type": "color",
+        "$value": "#1c2945"
+      },
+      "tint-cobalt-fg": {
+        "$type": "color",
+        "$value": "#a8c0ff"
+      },
+      "tint-indigo-bg": {
+        "$type": "color",
+        "$value": "#262848"
+      },
+      "tint-indigo-fg": {
+        "$type": "color",
+        "$value": "#aeb2ff"
+      },
+      "tint-steel-bg": {
+        "$type": "color",
+        "$value": "#1e2b34"
+      },
+      "tint-steel-fg": {
+        "$type": "color",
+        "$value": "#9cc0d8"
+      },
+      "tint-slate-bg": {
+        "$type": "color",
+        "$value": "#272a30"
+      },
+      "tint-slate-fg": {
+        "$type": "color",
+        "$value": "#c4c8cf"
+      },
+      "tint-stone-bg": {
+        "$type": "color",
+        "$value": "#2a2824"
+      },
+      "tint-stone-fg": {
+        "$type": "color",
+        "$value": "#cfc9bc"
+      },
+      "domain-fury": {
+        "$type": "color",
+        "$value": "#f49589"
+      },
+      "domain-fury-soft": {
+        "$type": "color",
+        "$value": "#3a1c1a"
+      },
+      "domain-fury-fg": {
+        "$type": "color",
+        "$value": "#ffc5bb"
+      },
+      "domain-calm": {
+        "$type": "color",
+        "$value": "#56c287"
+      },
+      "domain-calm-soft": {
+        "$type": "color",
+        "$value": "#14301f"
+      },
+      "domain-calm-fg": {
+        "$type": "color",
+        "$value": "#a2e2bc"
+      },
+      "domain-mind": {
+        "$type": "color",
+        "$value": "#7eb1f6"
+      },
+      "domain-mind-soft": {
+        "$type": "color",
+        "$value": "#172a45"
+      },
+      "domain-mind-fg": {
+        "$type": "color",
+        "$value": "#bad5fb"
+      },
+      "domain-body": {
+        "$type": "color",
+        "$value": "#f19a53"
+      },
+      "domain-body-soft": {
+        "$type": "color",
+        "$value": "#38240f"
+      },
+      "domain-body-fg": {
+        "$type": "color",
+        "$value": "#fbc99e"
+      },
+      "domain-chaos": {
+        "$type": "color",
+        "$value": "#c09ef2"
+      },
+      "domain-chaos-soft": {
+        "$type": "color",
+        "$value": "#2c1f42"
+      },
+      "domain-chaos-fg": {
+        "$type": "color",
+        "$value": "#ddcbfa"
+      },
+      "domain-order": {
+        "$type": "color",
+        "$value": "#dcbb45"
+      },
+      "domain-order-soft": {
+        "$type": "color",
+        "$value": "#322a10"
+      },
+      "domain-order-fg": {
+        "$type": "color",
+        "$value": "#f2dd92"
+      },
+      "threat-critical": {
+        "$type": "color",
+        "$value": "#ffc4d3"
+      },
+      "threat-critical-bg": {
+        "$type": "color",
+        "$value": "#ffc4d3"
+      },
+      "threat-critical-fg": {
+        "$type": "color",
+        "$value": "#1a0610"
+      },
+      "threat-high": {
+        "$type": "color",
+        "$value": "#ffc89d"
+      },
+      "threat-high-bg": {
+        "$type": "color",
+        "$value": "#47230b"
+      },
+      "threat-high-fg": {
+        "$type": "color",
+        "$value": "#ffb87f"
+      },
+      "threat-medium": {
+        "$type": "color",
+        "$value": "#ecd271"
+      },
+      "threat-medium-bg": {
+        "$type": "color",
+        "$value": "#322a0f"
+      },
+      "threat-medium-fg": {
+        "$type": "color",
+        "$value": "#efd77c"
+      },
+      "threat-low": {
+        "$type": "color",
+        "$value": "#c2d5e3"
+      },
+      "threat-low-bg": {
+        "$type": "color",
+        "$value": "#1e2a35"
+      },
+      "threat-low-fg": {
+        "$type": "color",
+        "$value": "#adc6da"
+      }
+    },
+    "dark": {
+      "bg": {
+        "$type": "color",
+        "$value": "#111a4a"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "#1a2562"
+      },
+      "surface-2": {
+        "$type": "color",
+        "$value": "#0c1338"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "text-muted": {
+        "$type": "color",
+        "$value": "#c3ccf5"
+      },
+      "line": {
+        "$type": "color",
+        "$value": "#3a4788"
+      },
+      "line-strong": {
+        "$type": "color",
+        "$value": "#b9c5fb"
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#fffaf0"
+      },
+      "accent-hover": {
+        "$type": "color",
+        "$value": "#ffe9b0"
+      },
+      "accent-soft": {
+        "$type": "color",
+        "$value": "#0a1030"
+      },
+      "on-accent": {
+        "$type": "color",
+        "$value": "#17142b"
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "#ffc93c"
+      },
+      "ok": {
+        "$type": "color",
+        "$value": "#6fcf97"
+      },
+      "ok-bg": {
+        "$type": "color",
+        "$value": "#13291d"
+      },
+      "warn": {
+        "$type": "color",
+        "$value": "#f2b65a"
+      },
+      "warn-bg": {
+        "$type": "color",
+        "$value": "#2f2410"
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "#ff8a7a"
+      },
+      "danger-hover": {
+        "$type": "color",
+        "$value": "#ffb0a5"
+      },
+      "danger-bg": {
+        "$type": "color",
+        "$value": "#361b1c"
+      },
+      "on-danger": {
+        "$type": "color",
+        "$value": "#17142b"
+      },
+      "scrollbar-thumb": {
+        "$type": "color",
+        "$value": "#b9c5fb"
+      },
+      "shadow-raised": {
+        "$type": "shadow",
+        "$value": "0 1px 2px rgb(8 8 40 / 0.3), 0 10px 22px rgb(8 8 40 / 0.38)"
+      },
+      "scrim": {
+        "$type": "color",
+        "$value": "rgb(8 8 40 / 0.6)"
+      },
+      "tint-cobalt-bg": {
+        "$type": "color",
+        "$value": "#1c2945"
+      },
+      "tint-cobalt-fg": {
+        "$type": "color",
+        "$value": "#a8c0ff"
+      },
+      "tint-indigo-bg": {
+        "$type": "color",
+        "$value": "#262848"
+      },
+      "tint-indigo-fg": {
+        "$type": "color",
+        "$value": "#aeb2ff"
+      },
+      "tint-steel-bg": {
+        "$type": "color",
+        "$value": "#1e2b34"
+      },
+      "tint-steel-fg": {
+        "$type": "color",
+        "$value": "#9cc0d8"
+      },
+      "tint-slate-bg": {
+        "$type": "color",
+        "$value": "#272a30"
+      },
+      "tint-slate-fg": {
+        "$type": "color",
+        "$value": "#c4c8cf"
+      },
+      "tint-stone-bg": {
+        "$type": "color",
+        "$value": "#2a2824"
+      },
+      "tint-stone-fg": {
+        "$type": "color",
+        "$value": "#cfc9bc"
+      },
+      "domain-fury": {
+        "$type": "color",
+        "$value": "#f0705f"
+      },
+      "domain-fury-soft": {
+        "$type": "color",
+        "$value": "#3a1c1a"
+      },
+      "domain-fury-fg": {
+        "$type": "color",
+        "$value": "#ffb4a8"
+      },
+      "domain-calm": {
+        "$type": "color",
+        "$value": "#4fbf82"
+      },
+      "domain-calm-soft": {
+        "$type": "color",
+        "$value": "#14301f"
+      },
+      "domain-calm-fg": {
+        "$type": "color",
+        "$value": "#a2e2bc"
+      },
+      "domain-mind": {
+        "$type": "color",
+        "$value": "#6ca6f5"
+      },
+      "domain-mind-soft": {
+        "$type": "color",
+        "$value": "#172a45"
+      },
+      "domain-mind-fg": {
+        "$type": "color",
+        "$value": "#b6d2fb"
+      },
+      "domain-body": {
+        "$type": "color",
+        "$value": "#f0964c"
+      },
+      "domain-body-soft": {
+        "$type": "color",
+        "$value": "#38240f"
+      },
+      "domain-body-fg": {
+        "$type": "color",
+        "$value": "#fbc89c"
+      },
+      "domain-chaos": {
+        "$type": "color",
+        "$value": "#b48bf0"
+      },
+      "domain-chaos-soft": {
+        "$type": "color",
+        "$value": "#2c1f42"
+      },
+      "domain-chaos-fg": {
+        "$type": "color",
+        "$value": "#dac6fa"
+      },
+      "domain-order": {
+        "$type": "color",
+        "$value": "#dcbb45"
+      },
+      "domain-order-soft": {
+        "$type": "color",
+        "$value": "#322a10"
+      },
+      "domain-order-fg": {
+        "$type": "color",
+        "$value": "#f2dd92"
+      },
+      "threat-critical": {
+        "$type": "color",
+        "$value": "#ffc4d3"
+      },
+      "threat-critical-bg": {
+        "$type": "color",
+        "$value": "#ffc4d3"
+      },
+      "threat-critical-fg": {
+        "$type": "color",
+        "$value": "#1a0610"
+      },
+      "threat-high": {
+        "$type": "color",
+        "$value": "#ffa45c"
+      },
+      "threat-high-bg": {
+        "$type": "color",
+        "$value": "#47230b"
+      },
+      "threat-high-fg": {
+        "$type": "color",
+        "$value": "#ffb87f"
+      },
+      "threat-medium": {
+        "$type": "color",
+        "$value": "#e9cc5e"
+      },
+      "threat-medium-bg": {
+        "$type": "color",
+        "$value": "#322a0f"
+      },
+      "threat-medium-fg": {
+        "$type": "color",
+        "$value": "#efd77c"
+      },
+      "threat-low": {
+        "$type": "color",
+        "$value": "#9dbbd2"
+      },
+      "threat-low-bg": {
+        "$type": "color",
+        "$value": "#1e2a35"
+      },
+      "threat-low-fg": {
+        "$type": "color",
+        "$value": "#adc6da"
+      }
+    }
+  }
+}

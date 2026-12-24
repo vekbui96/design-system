@@ -1,11 +1,15 @@
 import "../dist/fonts/commons.css";
 import "../dist/fonts/portfolio.css";
+import "../dist/fonts/hand.css";
 import "../dist/tokens.css";
 import "../dist/base.css";
 import "../dist/components.css";
 import "../stories/generated/scoped-themes.css";
 import "../dist/scoped/riftbound.css";
 import "../dist/scoped/portfolio.css";
+import "../dist/scoped/table.css";
+import "../dist/scoped/playing-card.css";
+import "../dist/optin/playcard.css";
 import "./preview.css";
 import commons from "../dist/themes/commons.css?inline";
 import portfolio from "../dist/themes/portfolio.css?inline";

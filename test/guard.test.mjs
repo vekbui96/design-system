@@ -1,6 +1,6 @@
 // Component and base CSS use roles and scale tokens only.
 //
-// Fails, in src/components/*.css and src/base.css, on:
+// Fails, in src/components/*.css, src/optin/*.css and src/base.css, on:
 //   - colour literals: hex, rgb()/hsl()/oklch()/lab()/color-mix(), named colours
 //   - system colours (CanvasText, Highlight, ...) outside @media (forced-colors: active)
 //   - font-family / font: other than var(--font-*) or inherit; font-weight other than var(--weight-*)
@@ -86,6 +86,7 @@ export function violations(file, text) {
 
 const files = [
   ...readdirSync(join(ROOT, "src", "components")).map((f) => `src/components/${f}`),
+  ...readdirSync(join(ROOT, "src", "optin")).map((f) => `src/optin/${f}`),
   "src/base.css",
 ];
 

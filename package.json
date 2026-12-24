@@ -1,6 +1,6 @@
 {
   "name": "@vekbui96/design-system",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Ve's shared design system: DTCG tokens, per-site themes (commons, portfolio, cardlens, riftbound), scoped themes and framework-neutral component CSS",
   "license": "MIT",
   "type": "module",
@@ -31,6 +31,7 @@
     "./base.css": "./dist/base.css",
     "./components.css": "./dist/components.css",
     "./components/*": "./dist/components/*",
+    "./optin/*": "./dist/optin/*",
     "./themes/*": "./dist/themes/*",
     "./scoped/*": "./dist/scoped/*",
     "./fonts/*": "./dist/fonts/*",

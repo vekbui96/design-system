@@ -109,6 +109,15 @@ export function buildAll(root = ROOT) {
   out.set("dist/components.css", all);
   out.set("dist/base.css", HEADER("global element styles (box sizing, body, links, focus, .num, reduced motion)") + readFileSync(join(root, "src", "base.css"), "utf8").replace(/\r\n/g, "\n"));
 
+  // ---------- opt-in styles: one file each, never part of components.css ----------
+  const optinDir = join(root, "src", "optin");
+  for (const f of readdirSync(optinDir)
+    .filter((f) => f.endsWith(".css"))
+    .sort(byName)) {
+    const src = readFileSync(join(optinDir, f), "utf8").replace(/\r\n/g, "\n");
+    out.set(`dist/optin/${f}`, HEADER(`opt-in styles: ${f.replace(".css", "")} (not in components.css)`) + src);
+  }
+
   // ---------- fonts ----------
   const fontDir = join(root, "src", "fonts");
   for (const entry of readdirSync(fontDir, { withFileTypes: true })) {
