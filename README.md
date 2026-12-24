@@ -71,6 +71,19 @@ import "@vekbui96/design-system/scoped/riftbound.css"; // dist/scoped/<theme>.cs
 - Opt-in: nothing changes on a page that does not import a `scoped/` file. `<html data-theme="light|dark">`
   works as before.
 
+Two themes are made only for scopes, never as a site's theme (1.2.0): `table` (a deep cobalt card table) and
+`playing-card` (card stock on top of it, light in both modes). They come with an opt-in stylesheet and font:
+
+```js
+import "@vekbui96/design-system/fonts/hand.css"; // Grenze, their display face
+import "@vekbui96/design-system/scoped/table.css";
+import "@vekbui96/design-system/scoped/playing-card.css";
+import "@vekbui96/design-system/optin/playcard.css"; // ui-playcard, ui-poster
+```
+
+`playing-card` also carries `--art-*`, 15 illustration colours for card art (SVG fills). They are the one set
+of primitives a site may use directly, for decoration only: never for text, controls or status.
+
 Code that cannot read CSS (canvas, charts, emails) can import resolved values:
 
 ```js
@@ -86,6 +99,7 @@ cssVar("accent"); // "var(--accent)": prefer this in the DOM, it follows the the
 | `tokens.css` | the shared scale: `--text-*`, `--weight-*`, `--leading-*`, `--space-*`, `--radius*`, `--hairline`, `--tap`, `--gutter`, `--column*`, `--ease`, `--duration` |
 | `themes/<name>.css` | one theme: its primitives (palette, `--font-*`, shadows, scrims) and the semantic roles in light and dark |
 | `components.css`, `components/<name>.css` | the component CSS, all in one file or one file per component |
+| `optin/<name>.css` | opt-in component styles that are not in `components.css` (`playcard.css`) |
 | `base.css` | global element styles (from Commons' base.css) |
 | `fonts/<theme>.css`, `fonts/<theme>/` | self-hosted font faces and files (OFL), with metric-matched fallbacks for commons |
 | `tokens.js`, `tokens.d.ts`, `tokens.json` | resolved values per theme and mode, the role list, the scale |
@@ -127,6 +141,7 @@ Added in 1.1.0, in every theme and mode:
 | Disclosure | `ui-disclosure` (+ `--quiet`), `__summary` (a `<summary>`, or a `<button aria-expanded>`), `__body`; the arrow turns when open |
 | Switch | `ui-switch`, `__input` (a checkbox with `role="switch"`), `__label` |
 | Dialog, sheet | `ui-dialog` (+ `--sheet`), `__body`, `__title`, `__text`, `__actions` |
+| Playing card (opt-in: `optin/playcard.css`) | `ui-playcard` (+ `--end`, `--behind`), `__title`, `__art`, `__text`, `__live`; `ui-poster` (+ `--sm`) headings |
 | Toast | `ui-toast-region`, `ui-toast` (+ `--ok` / `--warn` / `--danger`), `__message`, `__close` |
 | Notice | `ui-notice` (+ `--ok` / `--warn` / `--danger` / `--info`), `__icon`, `__title`, `__text` |
 | Skeleton, spinner | `ui-skeleton`, `ui-spinner` |

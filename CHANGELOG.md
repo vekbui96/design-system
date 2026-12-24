@@ -3,6 +3,21 @@
 Every release is a git tag (`vX.Y.Z`); sites pin it as `github:vekbui96/design-system#vX.Y.Z`.
 Semver: a renamed class or role is major, a new component, role or theme is minor, a value fix is patch.
 
+## 1.2.0 - 2026-12-23
+
+Additive and opt-in: a site that moves its pin from 1.1.0 looks the same until it imports one of the new files.
+For the private Commons homepage ("The Hand": apps as a fanned hand of cards on a table).
+
+- **`table` theme**: a deep cobalt card table, white text, yellow focus ring; darker in dark mode.
+- **`playing-card` theme**: warm card stock with dark ink, light in both modes, for cards and sheets on the
+  table. It also carries an illustration palette, `--art-*` (15 colours, decoration only).
+  Both are meant to be used scoped (`scoped/table.css`, `scoped/playing-card.css`).
+- **`optin/playcard.css`** (new export `./optin/*`, never part of `components.css`): `ui-playcard`
+  (`__title`, `__art`, `__text`, `__live`, `--end`, `--behind`) and `ui-poster` headings.
+- **`fonts/hand.css`**: Grenze (Omnibus-Type, SIL OFL 1.1, licence text included), Latin subset, 38 KB.
+- No new roles, and `components.css`, `base.css`, `tokens.css` and the existing themes are unchanged apart
+  from the version line, so Ops, NFC controls, the portfolio and CardLens look the same.
+
 ## 1.1.0 - 2026-12-13
 
 Additive: a site that moves its pin from 1.0.0 looks the same until it uses something new.

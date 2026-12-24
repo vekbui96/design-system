@@ -3,7 +3,9 @@ import { themeNames, themes } from "../dist/tokens.js";
 
 export const MODES = ["light", "dark"];
 // Commons first (most sites use it), then the rest in name order.
-const ORDER = [...themeNames].sort((a, b) => (a === "commons" ? -1 : b === "commons" ? 1 : a < b ? -1 : 1));
+// Scope-only themes (tokens' ds.theme.scopeOnly) have their own story (playcard.stories.js).
+const SCOPE_ONLY = ["table", "playing-card"];
+const ORDER = themeNames.filter((t) => !SCOPE_ONLY.includes(t)).sort((a, b) => (a === "commons" ? -1 : b === "commons" ? 1 : a < b ? -1 : 1));
 
 /**
  * Every theme x mode side by side. Each panel carries its theme's primitives and roles
